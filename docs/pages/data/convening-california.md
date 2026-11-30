@@ -121,7 +121,7 @@ This gives us both things we wanted. Every panel in the pool matches the targets
 
 <div class="figure-1">
   <div class="illustration">
-    <img src="/papers/bobra-water-2/dtmd-fig-1.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
+    <img src="/papers/haas-engaged-1/cc-fig-1.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
   </div>
   <div class="caption">
     <b>Figure 1.</b> Illustrative example of how stratified sortition selects a group that more closely matches population targets, even when the volunteer pool is skewed.
@@ -147,7 +147,7 @@ Each round we:
 
 <div class="figure-1">
   <div class="illustration">
-    <img src="/papers/bobra-water-2/dtmd-fig-1.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
+    <img src="/papers/haas-engaged-1/cc-fig-2.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
   </div>
   <div class="caption">
     <b>Figure 2.</b> Illustrative timeline showing how successive rounds of invitations, registration, and discussions overlapped as we worked toward our participation goal. Timing is not to scale.
