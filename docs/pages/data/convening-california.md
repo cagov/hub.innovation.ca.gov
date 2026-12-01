@@ -1,5 +1,5 @@
 ---
-title: Convening California - building discussion groups that mirror the state
+title: Convening California - Building discussion groups that mirror the state
 parentid: Data
 description: ODI used classical algorithms and AI classification to convene a group of Californians that mirrored the state population.
 headerlabel: Papers
