@@ -1,7 +1,7 @@
 ---
 title: Chart anatomy
-parentid: ODI's data visualization styleguide
-parentidlink: /data/visualization-guidelines/odi-data-visualization-styleguide/
+parentid: ODI's data visualization style guide
+parentidlink: /data/visualization-guidelines/odi-data-visualization-style-guide/
 description: The parts of a chart and what each one uses
 headerlabel: Guides and playbooks
 headericon: book
@@ -18,7 +18,7 @@ Every chart should have the same parts. Include each one unless you have a reaso
 1. **Legend.** Names the color of each group, here the two years. Put it above the chart. `Noto Sans Regular`, `14px`, dark gray {% hex "#1e1e1e" %}.
 1. **Category labels.** Name each bar or group. `Noto Sans SemiBold`, `14px`, dark gray {% hex "#1e1e1e" %}.
 1. **Data labels.** Show the value on each bar, `8px` past its end. `Noto Sans Mono`, `14px`, dark gray {% hex "#1e1e1e" %}.
-1. **Bars, lines, or other marks.** Use ODI chart colors. See [Color](/data/visualization-guidelines/odi-data-visualization-styleguide/color/).
+1. **Bars, lines, or other marks.** Use ODI chart colors. See [Color](/data/visualization-guidelines/odi-data-visualization-style-guide/color/).
 1. **X-axis line.** A `1px` gray {% hex "#72717c" %} line along the bottom of the chart, from zero to the last tick. Bar charts have no gridlines: the data labels give the exact values.
 1. **X-axis ticks.** A `6px` gray {% hex "#72717c" %} mark hanging below the axis line at each axis label.
 1. **Axis labels.** The numbers along the value axis, `8px` below the ticks. `Noto Sans Mono`, `14px`, gray {% hex "#72717c" %}.

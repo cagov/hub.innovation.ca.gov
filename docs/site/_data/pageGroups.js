@@ -187,27 +187,27 @@ module.exports = [
         ],
       },
       {
-        url: '/data/visualization-guidelines/odi-data-visualization-styleguide/',
-        label: "ODI's data visualization styleguide",
+        url: '/data/visualization-guidelines/odi-data-visualization-style-guide/',
+        label: "ODI's data visualization style guide",
         children: [
           {
-            url: '/data/visualization-guidelines/odi-data-visualization-styleguide/chart-anatomy/',
+            url: '/data/visualization-guidelines/odi-data-visualization-style-guide/chart-anatomy/',
             label: 'Chart anatomy',
           },
           {
-            url: '/data/visualization-guidelines/odi-data-visualization-styleguide/typography/',
+            url: '/data/visualization-guidelines/odi-data-visualization-style-guide/typography/',
             label: 'Typography',
           },
           {
-            url: '/data/visualization-guidelines/odi-data-visualization-styleguide/color/',
+            url: '/data/visualization-guidelines/odi-data-visualization-style-guide/color/',
             label: 'Color',
           },
           {
-            url: '/data/visualization-guidelines/odi-data-visualization-styleguide/spacing/',
+            url: '/data/visualization-guidelines/odi-data-visualization-style-guide/spacing/',
             label: 'Spacing',
           },
           {
-            url: '/data/visualization-guidelines/odi-data-visualization-styleguide/labels-and-callouts/',
+            url: '/data/visualization-guidelines/odi-data-visualization-style-guide/labels-and-callouts/',
             label: 'Labels and callouts',
           },
         ],

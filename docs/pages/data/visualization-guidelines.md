@@ -95,7 +95,7 @@ Use this toolkit to create clear and accessible visualizations or improve existi
             <div class="title"><h2>I want to style my chart for ODI’s brand</h2></div>
             <div class="description">Learn more about the elements of a chart, typography, spacing and color palettes that we use at ODI.</div>
             <div class="link">
-            <a href="/data/visualization-guidelines/odi-data-visualization-styleguide/">ODI data visualization styleguide</a> <span class="angle-bracket"></span>
+            <a href="/data/visualization-guidelines/odi-data-visualization-style-guide/">ODI data visualization style guide</a> <span class="angle-bracket"></span>
             </div>
         </div>
     </div>

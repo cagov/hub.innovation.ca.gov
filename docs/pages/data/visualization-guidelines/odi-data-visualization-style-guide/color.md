@@ -1,7 +1,7 @@
 ---
 title: Color
-parentid: ODI's data visualization styleguide
-parentidlink: /data/visualization-guidelines/odi-data-visualization-styleguide/
+parentid: ODI's data visualization style guide
+parentidlink: /data/visualization-guidelines/odi-data-visualization-style-guide/
 description: ODI's chart colors, with hex and RGB values you can copy into your code
 headerlabel: Guides and playbooks
 headericon: book

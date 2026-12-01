@@ -1,7 +1,7 @@
 ---
 title: Spacing
-parentid: ODI's data visualization styleguide
-parentidlink: /data/visualization-guidelines/odi-data-visualization-styleguide/
+parentid: ODI's data visualization style guide
+parentidlink: /data/visualization-guidelines/odi-data-visualization-style-guide/
 description: How much room to leave around and inside a chart
 headerlabel: Guides and playbooks
 headericon: book

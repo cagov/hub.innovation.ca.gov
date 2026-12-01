@@ -1,7 +1,7 @@
 ---
 title: Labels and callouts
-parentid: ODI's data visualization styleguide
-parentidlink: /data/visualization-guidelines/odi-data-visualization-styleguide/
+parentid: ODI's data visualization style guide
+parentidlink: /data/visualization-guidelines/odi-data-visualization-style-guide/
 description: Where labels go, and how to style annotations and tooltips
 headerlabel: Guides and playbooks
 headericon: book
@@ -27,8 +27,8 @@ Data labels show the value of each bar, point, or slice.
 ## Direct labels and legends
 
 - Label lines at their right end, `8px` past the last point, instead of using a legend.
-- Use a legend when labels would crowd the chart, like a scatterplot with many dots, or when bars come in pairs, like this year and last year. Put it above the chart. See [Chart anatomy](/data/visualization-guidelines/odi-data-visualization-styleguide/chart-anatomy/).
-- Never rotate category labels or data labels. Only the y-axis title may be rotated (see [Chart anatomy](/data/visualization-guidelines/odi-data-visualization-styleguide/chart-anatomy/)). If category labels are long, use horizontal bars or let the label wrap to two lines.
+- Use a legend when labels would crowd the chart, like a scatterplot with many dots, or when bars come in pairs, like this year and last year. Put it above the chart. See [Chart anatomy](/data/visualization-guidelines/odi-data-visualization-style-guide/chart-anatomy/).
+- Never rotate category labels or data labels. Only the y-axis title may be rotated (see [Chart anatomy](/data/visualization-guidelines/odi-data-visualization-style-guide/chart-anatomy/)). If category labels are long, use horizontal bars or let the label wrap to two lines.
 - Keep labels dark gray. Don’t color them to match their line or bar.
 
 ## Annotations
@@ -48,7 +48,7 @@ Use annotations to point out what matters, like when a law took effect or how a 
 
 **3. Highlighted range.** A stretch of time or values that matters, like a recession or a program’s first year.
 
-- A pale wash behind the chart, in the Background version of a color (see [Color](/data/visualization-guidelines/odi-data-visualization-styleguide/color/)), with a short label in its top-left corner. `Noto Sans Regular`, `14px`, dark gray {% hex "#1e1e1e" %}.
+- A pale wash behind the chart, in the Background version of a color (see [Color](/data/visualization-guidelines/odi-data-visualization-style-guide/color/)), with a short label in its top-left corner. `Noto Sans Regular`, `14px`, dark gray {% hex "#1e1e1e" %}.
 - Put it behind the data, never over it.
 - Use one highlighted range per chart.
 
@@ -75,7 +75,7 @@ On phones and in small multiples, there’s less room. Cut labels before you shr
 - Shorten category labels, or let them wrap to two lines.
 - Use direct labels instead of a legend when you can.
 - If data labels would overlap, drop them and add a data table.
-- Don’t make any text smaller than `12px`. See [Typography](/data/visualization-guidelines/odi-data-visualization-styleguide/typography/).
+- Don’t make any text smaller than `12px`. See [Typography](/data/visualization-guidelines/odi-data-visualization-style-guide/typography/).
 
 Learn more in [Writing effective text](/data/visualization-guidelines/follow-data-visualization-best-practices/writing-effective-text/) and [Accessibility](/data/visualization-guidelines/follow-data-visualization-best-practices/accessibility/).
 

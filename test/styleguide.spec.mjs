@@ -15,7 +15,7 @@ test('intro links to the five pages', async ({ page }) => {
 // ---- Color swatches and copy buttons (Task 2) ----
 import fs from 'node:fs';
 
-const COLOR_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-styleguide/color/';
+const COLOR_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-style-guide/color/';
 
 test.describe('color swatches', () => {
   test.use({ permissions: ['clipboard-read', 'clipboard-write'] });
@@ -110,7 +110,7 @@ test('color page sections in Figma order', async ({ page }) => {
 });
 
 // ---- Typography (Task 4) ----
-const TYPE_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-styleguide/typography/';
+const TYPE_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-style-guide/typography/';
 
 test('type table has 9 rows from Figma', async ({ page }) => {
   await page.goto(TYPE_URL);
@@ -135,8 +135,8 @@ for (const url of [TYPE_URL, COLOR_URL]) {
 }
 
 // ---- Chart anatomy and Spacing (Task 5) ----
-const ANATOMY_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-styleguide/chart-anatomy/';
-const SPACING_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-styleguide/spacing/';
+const ANATOMY_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-style-guide/chart-anatomy/';
+const SPACING_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-style-guide/spacing/';
 
 test('chart anatomy has two diagrams and their parts lists', async ({ page }) => {
   await page.goto(ANATOMY_URL);
@@ -158,7 +158,7 @@ test('spacing has both redlines and the values list', async ({ page }) => {
 });
 
 // ---- Labels and callouts (Task 6) ----
-const LABELS_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-styleguide/labels-and-callouts/';
+const LABELS_URL = testLocation + '/data/visualization-guidelines/odi-data-visualization-style-guide/labels-and-callouts/';
 
 test('labels and callouts sections and current rules', async ({ page }) => {
   await page.goto(LABELS_URL);
@@ -179,7 +179,7 @@ test('labels and callouts sections and current rules', async ({ page }) => {
 // ---- Links in (Task 7) ----
 test('best practices landing links to the styleguide', async ({ page }) => {
   await page.goto(testLocation + '/data/visualization-guidelines/follow-data-visualization-best-practices/');
-  await expect(page.locator('main article p a[href="/data/visualization-guidelines/odi-data-visualization-styleguide/"]')).toHaveCount(1);
+  await expect(page.locator('main article p a[href="/data/visualization-guidelines/odi-data-visualization-style-guide/"]')).toHaveCount(1);
 });
 
 // ---- Final review fixes ----

@@ -132,6 +132,7 @@ const HOMEPAGE2_TILES = [
       'charts',
       'graphs',
       'choose the right chart',
+      'style guide',
       'styleguide'
     ],
   },

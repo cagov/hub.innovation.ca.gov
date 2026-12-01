@@ -1,5 +1,5 @@
 ---
-title: ODI's data visualization styleguide
+title: ODI's data visualization style guide
 parentid: Data visualization guidelines
 parentidlink: /data/visualization-guidelines/
 description: The fonts, colors, and spacing that make a chart look like ODI's
@@ -16,25 +16,25 @@ The guide covers common chart design patterns, including color, typography, and 
 This is a living guide that will evolve as our team's needs change.
 
 
-## Explore the styleguide:
+## Explore the style guide:
 
-### [Chart anatomy](/data/visualization-guidelines/odi-data-visualization-styleguide/chart-anatomy/)
+### [Chart anatomy](/data/visualization-guidelines/odi-data-visualization-style-guide/chart-anatomy/)
 
 The parts of a chart and how to style each element.
 
-### [Typography](/data/visualization-guidelines/odi-data-visualization-styleguide/typography/)
+### [Typography](/data/visualization-guidelines/odi-data-visualization-style-guide/typography/)
 
 Fonts and sizes for every piece of chart text.
 
-### [Color](/data/visualization-guidelines/odi-data-visualization-styleguide/color/)
+### [Color](/data/visualization-guidelines/odi-data-visualization-style-guide/color/)
 
 ODI's chart colors, with hex and RGB values you can copy.
 
-### [Spacing](/data/visualization-guidelines/odi-data-visualization-styleguide/spacing/)
+### [Spacing](/data/visualization-guidelines/odi-data-visualization-style-guide/spacing/)
 
 How much room to leave around and inside a chart.
 
-### [Labels and callouts](/data/visualization-guidelines/odi-data-visualization-styleguide/labels-and-callouts/)
+### [Labels and callouts](/data/visualization-guidelines/odi-data-visualization-style-guide/labels-and-callouts/)
 
 Where labels go, and how to style annotations and tooltips.
 
