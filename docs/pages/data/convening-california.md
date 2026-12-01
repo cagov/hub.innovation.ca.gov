@@ -34,8 +34,6 @@ We received 2,702 published responses, and 2,194 of those people said they would
 
 ### Phase 2: A series of live discussions
 
-![](/papers/allen-housing-1/mtm-fig-1.png)
-
 The next phase of our engagement was a series of moderated live discussions over Zoom. Our goal was at least 100 participants. Each discussion would be 2 hours long, with no more than 15 people (ideally 5-10), so that every person had a good chance of being heard and there was enough room for debate and discussion. We wanted the participants to roughly represent the population of California across 5 demographic dimensions:
 
 * Age
