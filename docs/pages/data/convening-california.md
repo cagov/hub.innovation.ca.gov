@@ -32,7 +32,7 @@ We also asked about age, gender, race and ethnicity, field of work, county of re
 
 We received 2,702 published responses, and 2,194 of those people said they would be interested in participating in a live discussion about this topic with fellow Californians. This was our Phase 2.
 
-### Phase 2: A series of live discussions
+## Phase 2: A series of live discussions
 
 The next phase of our engagement was a series of moderated live discussions over Zoom. Our goal was at least 100 participants. Each discussion would be 2 hours long, with no more than 15 people (ideally 5-10), so that every person had a good chance of being heard and there was enough room for debate and discussion. We wanted the participants to roughly represent the population of California across 5 demographic dimensions:
 
