@@ -162,7 +162,42 @@ Our goal was to hear from about 100 Californians in small discussions where ever
 
 The chart below displays how close we came to meeting our targets for each demographic group.
 
-**(Interactive chart goes here, Jim)**
+<div class="demographics-chart" data-demographics-chart data-dimension="region">
+<div class="demographics-controls">
+<label class="demographics-select-label" for="demographics-select">Show participants by</label>
+<span class="demographics-select-wrap">
+<select id="demographics-select" class="demographics-select" data-demographics-select autocomplete="off" disabled>
+<option value="region" selected>Region</option>
+<option value="race">Race / ethnicity</option>
+<option value="gender">Gender</option>
+<option value="field">Field of work</option>
+<option value="age">Age</option>
+</select>
+</span>
+</div>
+<div class="demographics-svg-host" data-demographics-svg></div>
+<div data-demographics-table></div>
+<div class="demographics-source" data-source-for="region">
+<p class="demographics-source-label">Source for targets</p>
+<ul><li>Region: Every region gets a guaranteed voice (at least 6). We filled the rest of seats proportional to California's 2026 population using American Community Survey (ACS) estimates.</li></ul>
+</div>
+<div class="demographics-source" data-source-for="race" hidden>
+<p class="demographics-source-label">Source for targets</p>
+<ul><li>Race / ethnicity: Mirrors 2026 Census / CA DOF projections.</li></ul>
+</div>
+<div class="demographics-source" data-source-for="gender" hidden>
+<p class="demographics-source-label">Source for targets</p>
+<ul><li>Gender: Mirrors 2026 Census / CA DOF projections.</li></ul>
+</div>
+<div class="demographics-source" data-source-for="field" hidden>
+<p class="demographics-source-label">Source for targets</p>
+<ul><li>Field of work: Based on California Employment Development Department’s <a href="https://labormarketinfo.edd.ca.gov/file/lfmonth/cal$pds.pdf">Industry Employment &amp; Labor Force (CES) statistics for April 2026</a> and <a href="https://labormarketinfo.edd.ca.gov/cgi/dataanalysis/areaselection.asp?tablename=ces">area selection tables</a>. The memo to the Governor’s Office specifically calls out logistics, healthcare, legal and financial services, creative industries, the public sector, and academia as priority sectors. We reflected that in these categories.</li></ul>
+</div>
+<div class="demographics-source" data-source-for="age" hidden>
+<p class="demographics-source-label">Source for targets</p>
+<ul><li>Age: Mirrors 2026 Census / CA DOF projections.</li></ul>
+</div>
+</div>
 
 Across all 5 demographic categories, the discussion groups landed closer to California's population than the survey pool did, with the biggest gains being in race and ethnicity and in region.
 
