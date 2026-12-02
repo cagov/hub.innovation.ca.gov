@@ -742,16 +742,16 @@ main.cagov-main {
       border-left: 4px solid #00315F;
       padding: 1.5rem;
       margin: 3rem 0;
+      /* Quote curls only on boxes marked as quotes; most boxes are examples or notes. */
+      &.quote div.blockquote-body::before {
+          content: "";
+          background-image: url(/img/pull-quote-curls.svg);
+          width: 25px;
+          height: 25px;
+          display: block;
+          background-repeat: no-repeat;
+      }
       div.blockquote-body {
-          /* Quote curls, except on labeled boxes like "Example:", which aren't quotations. */
-          &:not(:has(div.blockquote-header))::before {
-              content: "";
-              background-image: url(/img/pull-quote-curls.svg);
-              width: 25px;
-              height: 25px;
-              display: block;
-              background-repeat: no-repeat;
-          }
           div.blockquote-header {
               margin-bottom: 16px;
           }
