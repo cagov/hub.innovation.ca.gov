@@ -736,18 +736,27 @@ cagov-page-feedback {
 }
 
 main.cagov-main {
+  /* Matches the .cagov-pull-quote on innovation.ca.gov (e.g. /reports/data-strategy-report-2024/). */
   div.blockquote-container {
-      background-color: white;
-      padding: 24px 24px;
-      margin: 16px 0px;
+      background-color: #ECF1F6;
+      border-left: 4px solid #00315F;
+      padding: 1.5rem;
+      margin: 3rem 0;
       div.blockquote-body {
-          border-left: 3px solid #E3881B;
-          padding: 0px 24px;
+          /* Quote curls, except on labeled boxes like "Example:", which aren't quotations. */
+          &:not(:has(div.blockquote-header))::before {
+              content: "";
+              background-image: url(/img/pull-quote-curls.svg);
+              width: 25px;
+              height: 25px;
+              display: block;
+              background-repeat: no-repeat;
+          }
           div.blockquote-header {
               margin-bottom: 16px;
           }
           div.blockquote-content {
-              font-size: 14px;
+              line-height: 1.75;
               p:not(:last-child) {
                   margin-bottom: 0.75rem;
               }
