@@ -119,7 +119,7 @@ This gives us both things we wanted. Every panel in the pool matches the targets
 
 <div class="figure-1">
   <div class="illustration">
-    <img src="/papers/haas-engaged-1/cc-fig-1.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
+    <img src="/papers/haas-engaged-1/cc-fig-1.png" alt="From a skewed pool to a representative group. We identify a population target for 3 groups: 30% for Group A, 40% for Group B, and 30% for Group C. We then look at who opted-in to the discussions. A is overrepresented at 65%, B underrepresented at 25%, and C underrepresented at 10%. We run a lottery within each group for a specific number of seats: 6 for A, 8 for B, and 6 for C. This gives us 30%, 40%, and 30% proportions we wanted for the groups." />
   </div>
   <div class="caption">
     <b>Figure 1.</b> Illustrative example of how stratified sortition selects a group that more closely matches population targets, even when the volunteer pool is skewed.
@@ -145,7 +145,7 @@ Each round we:
 
 <div class="figure-1">
   <div class="illustration">
-    <img src="/papers/haas-engaged-1/cc-fig-2.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
+    <img src="/papers/haas-engaged-1/cc-fig-2.png" alt="A timeline shows 7 batches of invitations that go out over time. Each batch gets smaller from invited to registered to attended. The batches overlap with each other, taking less time as we get closer to the total participation goal." />
   </div>
   <div class="caption">
     <b>Figure 2.</b> Illustrative timeline showing how successive rounds of invitations, registration, and discussions overlapped as we worked toward our participation goal. Timing is not to scale.
