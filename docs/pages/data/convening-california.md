@@ -151,6 +151,7 @@ Each round we:
     <b>Figure 2.</b> Illustrative timeline showing how successive rounds of invitations, registration, and discussions overlapped as we worked toward our participation goal. Timing is not to scale.
   </div>
 </div>
+</br>
 
 Registration was not the end of the story either. Some registrants never showed up, and some invitees never registered at all. We treated both as open seats rather than lost ones. Anyone who had been invited but had not attended, and was not signed up for an upcoming session, went back into the candidate pool and could be drawn again, with a limit of 2 invitations per person.
 
