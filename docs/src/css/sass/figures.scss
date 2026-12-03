@@ -1,0 +1,33 @@
+/* FIGURES AND CAPTIONS (used in papers under docs/pages/data)
+
+   Caption below an image:
+     <img src="..." alt="..." />
+     <div class="caption"><b>Figure 1.</b> Caption text.</div>
+
+   Image and caption side by side:
+     <div class="figure-side-by-side">
+       <div class="illustration"><img src="..." alt="..." /></div>
+       <div class="caption"><b>Figure 2.</b> Caption text.</div>
+     </div>
+*/
+
+div.caption {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  margin-bottom: 1rem;
+}
+
+div.figure-side-by-side {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+
+  div.illustration img {
+    width: 100%;
+  }
+
+  div.caption {
+    padding: 0 1rem;
+    margin-bottom: 0;
+  }
+}
