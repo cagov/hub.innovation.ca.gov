@@ -121,7 +121,7 @@ This gives us both things we wanted. Every panel in the pool matches the targets
   <div class="illustration">
     <img src="/papers/haas-engaged-1/cc-fig-1.png" alt="From a skewed pool to a representative group. We identify a population target for 3 groups: 30% for Group A, 40% for Group B, and 30% for Group C. We then look at who opted-in to the discussions. A is overrepresented at 65%, B underrepresented at 25%, and C underrepresented at 10%. We run a lottery within each group for a specific number of seats: 6 for A, 8 for B, and 6 for C. This gives us 30%, 40%, and 30% proportions we wanted for the groups." />
   </div>
-  <div class="caption">
+  <div class="caption figure-1">
     <b>Figure 1.</b> Illustrative example of how stratified sortition selects a group that more closely matches population targets, even when the volunteer pool is skewed.
   </div>
 </div>
@@ -147,11 +147,10 @@ Each round we:
   <div class="illustration">
     <img src="/papers/haas-engaged-1/cc-fig-2.png" alt="A timeline shows 7 batches of invitations that go out over time. Each batch gets smaller from invited to registered to attended. The batches overlap with each other, taking less time as we get closer to the total participation goal." />
   </div>
-  <div class="caption">
+  <div class="caption figure-1">
     <b>Figure 2.</b> Illustrative timeline showing how successive rounds of invitations, registration, and discussions overlapped as we worked toward our participation goal. Timing is not to scale.
   </div>
 </div>
-</br>
 
 Registration was not the end of the story either. Some registrants never showed up, and some invitees never registered at all. We treated both as open seats rather than lost ones. Anyone who had been invited but had not attended, and was not signed up for an upcoming session, went back into the candidate pool and could be drawn again, with a limit of 2 invitations per person.
 
