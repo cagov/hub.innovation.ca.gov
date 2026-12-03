@@ -267,6 +267,31 @@ const HOMEPAGE2_TILES = [
     ],
   },
   {
+    title: 'Convening California',
+    description:
+      'How ODI used classical algorithms and AI classification to convene a group of Californians that mirrored the state population',
+    url: '/data/convening-california/',
+    topic: 'data',
+    topicLabel: 'Data',
+    type: 'papers',
+    typeLabel: 'Papers',
+    typeIcon: 'paper',
+    keywords: [
+      'case study',
+      'engaged california',
+      'sortition',
+      'lottery',
+      'AI classification',
+      'demographics',
+      'machine learning',
+      'stratified random sample',
+      'deliberative democracy',
+      'representation',
+      'algorithm',
+      'AI',
+    ],
+  },
+  {
     title: 'Developing trustworthy monitoring data',
     description:
       'ODI built an outlier detection tool to interactively assess environmental monitoring data quality',

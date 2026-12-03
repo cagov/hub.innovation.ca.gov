@@ -1,0 +1,185 @@
+/* Demographics chart on /data/convening-california/, drawn by
+   docs/src/js/demographics-chart.js. Ported from engaged.ca.gov's
+   ai-impact-report.css, light theme. */
+.demographics-chart {
+  --demographics-navy: #1c2745;
+  --demographics-ink: #0f152f;
+  --demographics-link: #1a5a96;
+
+  margin: 1rem 0 2.5rem;
+  overflow-anchor: none;
+
+  .demographics-controls {
+    margin-bottom: 1.5rem;
+  }
+
+  /* The chart is laid out in left-to-right coordinates, so it keeps its own direction. */
+  .demographics-svg-host {
+    direction: ltr;
+    width: 100%;
+  }
+
+  &:not(.js-enabled) .demographics-svg-host {
+    min-height: 460px;
+  }
+
+  .demographics-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: inherit;
+  }
+
+  .demographics-bar,
+  .demographics-cat-label {
+    transition: opacity 0.15s;
+    cursor: pointer;
+  }
+
+  .demographics-hit {
+    cursor: pointer;
+  }
+
+  /* Hover: the pointed-at category's label goes bold and its bars stay full
+     strength while the rest dim. */
+  .demographics-bar.is-dim {
+    opacity: 0.35;
+  }
+
+  .demographics-cat-label.is-hot {
+    font-weight: 700;
+    fill: var(--demographics-ink);
+  }
+
+  .demographics-cat-label.is-dim {
+    opacity: 0.6;
+  }
+
+  .demographics-source {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+
+    .demographics-source-label {
+      font-weight: 700;
+      margin: 0 0 0.25rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-inline-start: 1.25rem;
+    }
+  }
+}
+
+.demographics-visually-hidden,
+.demographics-chart .demographics-select-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Dropdown that replaces the native <select>: white field, navy hairline,
+   chevron flips when open, current item bold. */
+.demo-dropdown {
+  position: relative;
+  display: inline-block;
+  min-width: 15rem;
+  font-size: 1.125rem;
+  z-index: 2;
+
+  button.demo-dropdown-button {
+    all: unset;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.45rem 1rem;
+    border: 1.5px solid var(--demographics-navy);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--demographics-navy);
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background: #f6f7fa;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--demographics-link);
+      outline-offset: 2px;
+    }
+  }
+
+  .demo-dropdown-chevron {
+    flex: 0 0 auto;
+    width: 9px;
+    height: 9px;
+    margin-top: -4px;
+    border-right: 2px solid var(--demographics-navy);
+    border-bottom: 2px solid var(--demographics-navy);
+    transform: rotate(45deg);
+    transition: transform 0.15s ease;
+  }
+
+  &.is-open .demo-dropdown-chevron {
+    transform: rotate(-135deg);
+    margin-top: 4px;
+  }
+
+  .demo-dropdown-list {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: 1.5px solid var(--demographics-navy);
+    border-radius: 8px;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgb(28 39 69 / 0.15);
+
+    &[hidden] {
+      display: none;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--demographics-link);
+      outline-offset: 2px;
+    }
+  }
+
+  li.demo-dropdown-option {
+    margin: 0;
+    padding: 0.75rem 1rem;
+    color: var(--demographics-navy);
+    font-size: 1.125rem;
+    line-height: 1.4;
+    cursor: pointer;
+
+    &:nth-child(odd) {
+      background: #f6f7fa;
+    }
+
+    &:hover {
+      background: #e9edf5;
+    }
+
+    &.is-selected {
+      font-weight: 700;
+      background: #e3e9f2;
+    }
+  }
+}
