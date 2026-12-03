@@ -86,7 +86,7 @@ We followed their approach by deriving 6 simple features from the BKS time serie
   <div class="illustration">
     <img src="/papers/bobra-water-2/dtmd-fig-1.png" alt="The figure shows outliers in the green shaded area and inliers in the purple area." />
   </div>
-  <div class="caption">
+<div class="caption figure-1">
     <b>Figure 1.</b> The plot shows a two-dimensional cut through the feature space; the x-axis shows the pH, while the y-axis shows the autocorrelation. Purple points represent inliers, while green ones represent outliers.
   </div>
 </div>
