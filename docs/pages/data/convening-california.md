@@ -27,7 +27,7 @@ The engagement had 2 phases. Phase 1 was an open online survey. We asked 3 open-
 * How has AI impacted your job and workplace, if at all?
 * How do you expect AI to impact the economy?
 * What do you think the government should do about these impacts?
-* 
+
 We also asked about age, gender, race and ethnicity, field of work, county of residence, role at work, and whether the respondent would be interested in a live discussion with other Californians. Some of these answers would help us balance the discussions across 5 demographic categories. The written responses would give us a sixth, non-demographic category: people's views on AI.
 
 We received 2,702 published responses, and 2,194 of those people said they would be interested in participating in a live discussion about this topic with fellow Californians. This was our Phase 2.
