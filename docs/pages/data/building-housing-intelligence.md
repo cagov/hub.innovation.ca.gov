@@ -76,7 +76,7 @@ ODI and HCD worked together to convert logic from the Excel file to code. Using 
 
 Manual processes have costs beyond the actual hours spent on the review itself. Every hour of manual review takes away an hour from a deeper analysis and other tasks. *Homestead* helps reclaim time; the program runs overnight (~six hour run-time), **potentially saving HCD nearly 2,000 manual review hours every year**.
 
-<div class="blockquote-container">
+<div class="blockquote-container quote">
   <div class="blockquote-body">
      <div class="blockquote-content">
      “A manual data review process would require a full-time HCD staff member to work every hour for an entire year. That’s about 2,000 hours.”
