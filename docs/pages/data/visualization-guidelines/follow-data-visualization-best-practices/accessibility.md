@@ -45,5 +45,3 @@ Create content you can translate and reuse in different languages.
     * Grayscale consistency
 * Test charts on mobile devices, with keyboard navigation, and with screen readers.
 * Use accessibility tools (add links) to vet your palettes. Consider using the [ColorBrewer tool](https://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3), which has color-blind-safe palettes.
-
-The [Accessibility checklist]() has more information.
