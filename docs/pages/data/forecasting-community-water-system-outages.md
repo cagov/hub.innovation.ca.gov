@@ -52,22 +52,7 @@ The model, which is designed to run each spring and identify issues that may ari
 
 As a result, the model is easy to use, interpretable, and ethical. The model is easy to use and understand. Researchers can continually experiment with this initial model, which is publicly available, by adding more data sources and improving the model. By probing the output of the model with 'What if' questions, researchers can easily explain forecasts and build trust with the community. Finally, we vetted the model through an ethics toolkit, which assesses the historical and technical risk associated with each dataset, the reproducibility and interpretability of the algorithm itself, and the impact of the model on communities within California. Using these assessments, we developed mitigation strategies and recommendations.
 
-<style>
-    div.figure-1 {
-      display: grid;
-      grid-template-columns: 3fr 2fr;
-    }
-    div.figure-1 div.illustration img {
-        width:100%;
-    }
-    div.figure-1 div.caption {
-        padding: 0 1rem;
-        font-size: 16px;
-        font-weight: 400;
-        line-height: 26px;
-    }
-</style>
-<div class="figure-1">
+<div class="figure-side-by-side">
   <div class="illustration">
     <img src="/papers/bobra-water-1/fcw-fig-1.png" alt="Map of California showing community water systems affected by drought" />
   </div>
@@ -122,12 +107,9 @@ The biggest improvement in model performance will come from improving the data q
         border: 1px solid var(--ODI-Brand-Primary-primary-100, #C7D6E4);
         background: var(--CA-Base-Grays-gray-50, #FAFAFA);
     }
-    div.figure-2-caption {
+    div.caption.figure-2-caption {
         margin-top: 1rem;
         margin-bottom: 1.5rem;
-        font-size: 16px;
-        font-weight: 400;
-        line-height: 26px;
         text-align: left;
     }
 </style>
@@ -164,7 +146,7 @@ The biggest improvement in model performance will come from improving the data q
     <p>Together, these three recommendations lay the foundation for data-driven decision making.</p>
   </div>
 </div>
-<div class="figure-2-caption">
+<div class="caption figure-2-caption">
 <b>Figure 2.</b> Recommendations for future model improvements
 </div>
 
