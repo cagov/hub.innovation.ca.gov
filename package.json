@@ -27,7 +27,7 @@
   "devDependencies": {
     "@open-wc/eslint-config": "^11.0.0",
     "@playwright/test": "^1.25.1",
-    "axe-playwright": "^1.1.12",
+    "axe-playwright": "^2.2.2",
     "chalk": "^5.3.0",
     "esbuild": "^0.28.1",
     "eslint": "^7.32.0",
@@ -63,5 +63,12 @@
   },
   "volta": {
     "node": "18.15.0"
+  },
+  "overrides": {
+    "flat-cache": {
+      "rimraf": "6.1.4",
+      "glob": "14.0.6",
+      "minimatch": "11.0.10"
+    }
   }
 }
