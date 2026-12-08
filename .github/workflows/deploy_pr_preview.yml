@@ -11,17 +11,30 @@ concurrency: # replaces use of n1hility/cancel-previous-runs
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
+# A pull_request run executes the PR branch's own copy of this file and its
+# build code, so everything here must be treated as attacker-controllable by
+# anyone who can push a branch. The only AWS access it can obtain is the
+# `pr-preview` role, which can write to s3://pr.hub.innovation.ca.gov/pr/* and
+# invalidate distribution E2FU9OXT3L3CRY, and nothing else. Production
+# credentials live in the `production` environment, which only main can enter.
 jobs:
-  build_deploy:
+  # The build runs the contributor's own code (npm lifecycle scripts, the
+  # Eleventy config, the readability scorer). It runs in its own job that never
+  # receives AWS credentials, and hands the deploy job nothing but the finished
+  # static artifact.
+  build:
     if: "!contains(github.head_ref, 'dependabot')"
     runs-on: ubuntu-latest
-    permissions:
-      pull-requests: write
+    outputs:
+      urlsafe_branch_name: ${{ steps.branch.outputs.urlsafe_branch_name }}
     steps:
-      # - uses: n1hility/cancel-previous-runs@v2
-      #   with: 
-      #     token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          # do not leave a usable token in .git/config for build code to read
+          persist-credentials: false
       - name: Use Node.js 22
         uses: actions/setup-node@60edb5dd545a775178f52524783378180af0d1f8 # v4.0.2
         with:
@@ -35,8 +48,13 @@ jobs:
         shell: bash
         run: echo "BRANCH_NAME=$(echo ${GITHUB_HEAD_REF})" >> $GITHUB_ENV
       - name: Escape branch name for URL
+        id: branch
         shell: bash
-        run: echo "URLSAFE_BRANCH_NAME=$(echo ${BRANCH_NAME} | tr '[:upper:]' '[:lower:]' | sed 's|[^A-Za-z0-9-]|-|g' | sed -E 's|-*([A-Za-z0-9]*.*[A-Za-z0-9]+)-*|\1|')" >> $GITHUB_ENV
+        run: |
+          URLSAFE_BRANCH_NAME=$(echo ${BRANCH_NAME} | tr '[:upper:]' '[:lower:]' | sed 's|[^A-Za-z0-9-]|-|g' | sed -E 's|-*([A-Za-z0-9]*.*[A-Za-z0-9]+)-*|\1|')
+          echo "URLSAFE_BRANCH_NAME=${URLSAFE_BRANCH_NAME}" >> $GITHUB_ENV
+          # the deploy job needs this too, and it does not check the repo out
+          echo "urlsafe_branch_name=${URLSAFE_BRANCH_NAME}" >> $GITHUB_OUTPUT
       - name: Report escaped branch name
         shell: bash
         run: echo ${URLSAFE_BRANCH_NAME}
@@ -54,16 +72,72 @@ jobs:
           echo 'User-agent: *' > _site/robots.txt
           echo 'Disallow: /' >> _site/robots.txt
           echo 'Sitemap: https://hub.innovation.ca.gov/sitemap.xml' >> _site/robots.txt
+      - name: Package site
+        run: tar -cf site.tar -C _site .
+      - name: Upload site artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: site.tar
+          retention-days: 1
+
+  # This job holds the preview AWS credentials: no checkout, and nothing from
+  # the build workspace but the static artifact being published. It is given
+  # no write scope on the GITHUB_TOKEN; the PR comment is posted from the
+  # separate job below so that no third-party action runs in a process that
+  # can read the credentials out of its environment.
+  #
+  # Credentials are short-lived, obtained through GitHub OIDC; the role's trust
+  # policy accepts only the token subject
+  #   repo:cagov/hub.innovation.ca.gov:environment:pr-preview
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pr-preview
+    permissions:
+      contents: read
+      id-token: write # to request the OIDC token exchanged for AWS credentials
+    env:
+      URLSAFE_BRANCH_NAME: ${{ needs.build.outputs.urlsafe_branch_name }}
+    steps:
+      - name: Download site artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+      - name: Unpack site
+        run: |
+          mkdir -p _site
+          tar -xf site.tar -C _site
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a # v4.3.1
         with:
-          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          # environment variable on `pr-preview`, not a repository variable
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          role-session-name: hub-pr-preview-${{ github.run_id }}
           aws-region: us-west-1
       - name: Deploy to S3
-        run: aws s3 sync --follow-symlinks --delete ./_site s3://pr.hub.innovation.ca.gov/pr/${URLSAFE_BRANCH_NAME}
+        run: |
+          # the branch name now crosses a job boundary, and an empty value here
+          # would point --delete at the root of every PR preview
+          if [ -z "${URLSAFE_BRANCH_NAME}" ]; then
+            echo "URLSAFE_BRANCH_NAME is empty; refusing to sync" >&2
+            exit 1
+          fi
+          aws s3 sync --follow-symlinks --delete ./_site s3://pr.hub.innovation.ca.gov/pr/${URLSAFE_BRANCH_NAME}
       - name: invalidate Cloudfront
         run: aws cloudfront create-invalidation --distribution-id E2FU9OXT3L3CRY --paths "/*"
+
+  # add-pr-comment is a third-party action, so it is kept in a job of its own:
+  # it needs pull-requests: write, and this job has no AWS credentials in its
+  # environment and does not check the repository out.
+  comment:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    env:
+      URLSAFE_BRANCH_NAME: ${{ needs.build.outputs.urlsafe_branch_name }}
+    steps:
       - name: Post URL to PR
         uses: mshick/add-pr-comment@b8f338c590a895d50bcbfa6c5859251edc8952fc # v2.8.2
         with:
