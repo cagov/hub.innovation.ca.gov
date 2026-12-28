@@ -61,7 +61,7 @@ The CDTFA data science team adheres to four foundational principles designed to 
 
 Together, ODI and CDTFA developed a successful model for building a flexible data science team at CDTFA capable of using large and rich datasets to solve complex problems. Developing this five-person team required a strategic approach and some endurance. Together, we found that investing in a robust foundation at the outset enables better results during times of need. We can likely generalize our lessons to other organizations, but we recognize this is one of many ways to build a team. We're grateful to our teams at CDTFA and ODI and many other individuals for the time, support, and energy they invested into building this team.
 
-<div class="blockquote-container">
+<div class="blockquote-container quote">
   <div class="blockquote-body">
     <div class="blockquote-content">
       “One of the biggest lessons we learned from building our data science team was the importance of starting small and establishing trust. Setting clear, achievable goals helped our team demonstrate value early, while at the same time creating the foundation for larger, more impactful work. The technology matters, but it is the people, the relationships, and the shared sense of purpose that make lasting change possible.”</br>

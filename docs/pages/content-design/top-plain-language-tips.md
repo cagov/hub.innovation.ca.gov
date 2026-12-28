@@ -32,9 +32,9 @@ Make it clear who does what.
   <div class="blockquote-body">
     <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">
-      <p><strong>Original</strong></p>
+      <p><i>Original</i></p>
       <p>It is recommended that the form be filled out on your phone.</p>
-      <p><strong>Revised</strong></p>
+      <p><i>Revised</i></p>
       <p>We recommend you fill out the form on your phone.</p>
     </div>
   </div>
@@ -48,9 +48,9 @@ Readers can absorb each item separately. Use numbered lists for things that are 
   <div class="blockquote-body">
     <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">
-      <p><strong>Original</strong></p>
+      <p><i>Original</i></p>
       <p>To get a US passport, you’ll need: completed forms, evidence of citizenship, photo ID, passport photo, fees.</p>
-      <p><strong>Revised</strong></p>
+      <p><i>Revised</i></p>
       <p>To get a US passport, you’ll need:</p>
         <ul>
           <li>Completed forms</li>
@@ -89,9 +89,9 @@ Make them useful and short so readers can scan them effectively.
   <div class="blockquote-body">
     <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">
-      <p><strong>Original</strong></p>
+      <p><i>Original</i></p>
       <p>What is considered household hazardous waste?</p>
-      <p><strong>Revised</strong></p>
+      <p><i>Revised</i></p>
       <p>Household hazardous waste</p>
     </div>
   </div>
@@ -105,9 +105,9 @@ If all of the words are capitalized, people don’t know where to focus their at
   <div class="blockquote-body">
     <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">
-      <p><strong>Original</strong></p>
+      <p><i>Original</i></p>
       <p>Resources for Californians Impacted by Los Angeles Fires</p>
-      <p><strong>Revised</strong></p>
+      <p><i>Revised</i></p>
       <p>Resources for Californians impacted by Los Angeles fires</p>
     </div>
   </div>
@@ -121,9 +121,9 @@ Respect people’s time. Give them only what they need.
   <div class="blockquote-body">
     <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">
-      <p><strong>Original</strong></p>
+      <p><i>Original</i></p>
       <p>There are several factors that determine when your lot will be scheduled for debris removal.</p>
-      <p><strong>Revised</strong></p>
+      <p><i>Revised</i></p>
       <p>Several factors determine when debris is cleared from your lot.</p>
     </div>
   </div>
@@ -155,9 +155,9 @@ People can process each sentence and move to the next easily.
   <div class="blockquote-body">
     <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">
-      <p><strong>Original</strong></p>
+      <p><i>Original</i></p>
       <p>All applications and related documents, including medical records and information, are highly confidential.</p>
-      <p><strong>Revised</strong></p>
+      <p><i>Revised</i></p>
       <p>The information you share is strictly confidential. This includes medical records.</p>
     </div>
   </div>

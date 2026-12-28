@@ -72,7 +72,7 @@ Check reading levels with the [Hemingway Editor](http://hemingwayapp.com/). Elim
 
 <div class="blockquote-container">
   <div class="blockquote-body">
-    <div class="blockquote-header"><strong>Example:</strong></div>
+    <div class="blockquote-header"><strong>Example</strong></div>
     <div class="blockquote-content">We brought apples, bananas, and oranges.</div>
   </div>
 </div>
