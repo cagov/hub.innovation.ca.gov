@@ -11,7 +11,7 @@ Even accurate and clear data becomes ineffective if it is hard to read or intera
 
 ## Design for decisions
 
-Ask , “Does this word, chart, or color help someone act on the data?”
+Ask, “Does this word, chart, or color help someone act on the data?”
 
 ## Remove unnecessary chart elements or defaults
 

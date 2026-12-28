@@ -46,7 +46,7 @@ When using multiple colors, choose the type of color scale based on what the col
 * Use consistent colors across visualizations. Use the same color to represent the same category across related charts.
 * Don’t use color decoratively to make a chart “look nice.” 
 
-## Never rely on color alone
+## Don't rely on color alone
 * Pair colors with a legend or label describing the data mapped to that color.
 * Don’t rely on color alone to convey meaning, to make sure your labels are accessible to people with color blindness or low vision. Always pair color with labels, patterns or position.
 * In descriptions, refer to data by its label rather than its color. For example, use “California” instead of “the blue line”.

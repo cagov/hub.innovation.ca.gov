@@ -27,6 +27,6 @@ Acknowledge uncertainty, gaps, or constraints in the data.
 
 ## Make data downloadable 
 
-* Provide access to the underlying data, when possible.
+* Provide access to the underlying data, when possible and safe to do so.
 * Protect confidential and sensitive information.
 * When possible, add links in accessible formats such as a CSV, Excel or JSON file.

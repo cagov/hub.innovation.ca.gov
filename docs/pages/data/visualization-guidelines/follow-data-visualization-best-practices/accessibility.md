@@ -30,7 +30,7 @@ Design visualizations that everyone can use and understand.
 ## Don’t hide essential information
 
 * Make sure screen readers can access important information without relying on interactivity.
-* Repeat essential details in body text or a data table,
+* Repeat essential details in body text or a data table.
 * Don’t put essential information only in tooltips. 
 
 ## Support translation and adaptability
@@ -40,8 +40,8 @@ Create content you can translate and reuse in different languages.
 ## Test before you share with users
 * Check colors for:
     * Text and graphical contrast
-    * Adjacent-color contracts
+    * Adjacent-color contrast
     * Color-blindness simulation
     * Grayscale consistency
 * Test charts on mobile devices, with keyboard navigation, and with screen readers.
-* Use accessibility tools (add links) to vet your palettes. Consider using the [ColorBrewer tool](https://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3), which has color-blind-safe palettes.
+* Use accessibility tools to vet your palettes. Consider using the [ColorBrewer tool](https://colorbrewer2.org/#type=sequential&scheme=BuGn&n=3), which has color-blind-safe palettes.

@@ -38,7 +38,7 @@ A grouped (clustered) bar chart places bars side by side in each category. This 
 ### Best practices
 
 * Use when comparing 2-3 subcategories in each main category. More than 3 groups becomes hard to read. Consider small multiples instead.
-* Group together the bars you most want people to compare most. This makes it easy for people to compare them.
+* Group together the bars you want people to compare most. This makes it easy for people to compare them.
 * Use small gaps between bars within a group and larger gaps between groups.
 * Avoid gruoped (clustered) bars for time series.
 * These recommendations are specific to grouped bar charts. For guidance on accessibility, color, and other topics, visit [Data visualization best practices](/data/visualization-guidelines/best-practices).

@@ -9,6 +9,8 @@ headericon: book
 
 Data visualizations influence how people understand communities and outcomes. Thoughtful design helps avoid harm, bias, and exclusion. It also makes data easier to understand and use, including by communities represented in the data.
 
+Listed below are recommendations for ensuring equity in data visualizations.
+
 ## Be empathetic
 
 * Consider how the data, framing, and presentation may affect different communities. 

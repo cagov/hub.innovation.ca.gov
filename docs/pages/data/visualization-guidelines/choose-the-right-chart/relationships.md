@@ -21,7 +21,7 @@ A scatterplot plots 2 variables against each other. Each point represents one ob
 * Label notable outliers.
 * Fill points with reduced opacity (10-30%) if dots overlap. 
   * Overlapping dots will show the density of areas (like a heatmap).
-* These recommendations are specific to scatter plots. For guidance on accessibility, color, and other topics, visit [Data visualization best practices](/data/visualization-guidelines/best-practices).
+* These recommendations are specific to scatterplots. For guidance on accessibility, color, and other topics, visit [Data visualization best practices](/data/visualization-guidelines/best-practices).
 
 ## Bubble charts
 

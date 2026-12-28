@@ -29,7 +29,7 @@ Consider how visualizations may affect different communities.
 
 ### [Accessibility](/data/visualization-guidelines/follow-data-visualization-best-practices/accessibility)
 
-Make visualizations easy to use for as many people.
+Make visualizations easy to use for as many people as possible.
 
 ### [Transparency](/data/visualization-guidelines/follow-data-visualization-best-practices/transparency)
 

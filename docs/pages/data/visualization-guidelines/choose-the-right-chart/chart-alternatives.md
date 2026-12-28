@@ -18,7 +18,7 @@ A KPI displays a single key number prominently. It’s best for giving high-leve
 ### Best practices
 * Include a label that explains what the number measures. 
 * When helpful, add context such as a comparison to target or a trend over time.
-* These recommendations are specific to KPI’s. For guidance on accessibility, color, and other topics, visit [Data visualization best practices](/data/visualization-guidelines/best-practices).
+* These recommendations are specific to KPIs. For guidance on accessibility, color, and other topics, visit [Data visualization best practices](/data/visualization-guidelines/best-practices).
 
 ## Statistic with icon
 

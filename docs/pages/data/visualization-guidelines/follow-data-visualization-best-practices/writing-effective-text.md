@@ -12,7 +12,7 @@ headericon: book
 ### Write descriptive titles
 
 * Use chart titles that clearly describe what the visualization shows.
-* Don’t write chart titles that only describe the chart type. For example, the Revenue Bar Chart.
+* Don’t write chart titles that only describe the chart type. For example, the 'Revenue bar chart.'
 * If there are axes, write chart titles that describe what’s on each axis.
     * Bad example: Investment type
     * Good example: Types of investments by number of partnerships
@@ -23,7 +23,7 @@ headericon: book
 
 * Declarative titles describe the information depicted in the chart. Interpretive titles state the finding or key takeaway.
 * Use an interpretive title when you are showing a specific insight or takeaway.
-* Use a declarative subtitle to describe what the visualization shows. For example: Three programs account for most applications, Application by program.
+* Use a declarative subtitle to describe what the visualization shows. For example, <strong>Title:</strong> Three programs account for most applications, <strong>Subtitle:</strong> Application by program.
 
 <picture>
   <source media="(min-width: 768px)" srcset="/img/dataviz/best-practices/titles-do-dont-desktop.png" width="1040" height="496">
@@ -52,7 +52,7 @@ headericon: book
 * Don’t use database field names or technical units without defining them.
 * Spell out what the axis represents and include units.
 * Don’t assume people know an abbreviation. Use long-form units instead of abbreviations.
-* For charts intended for the general public, aim for an 8th grade reading level or lower. Use tools like hemingwayapp.com to check the reading level of your text.
+* For charts intended for the general public, aim for an 8th grade reading level or lower. Use tools like [hemingwayapp.com](https://hemingwayapp.com/) to check the reading level of your text.
 
 ### Text formatting and capitalization
 * Use sentence case, even in titles and column headings
@@ -76,7 +76,7 @@ headericon: book
 
 ## Dates and time
 
-* When showing months in a time series, use 3 letter abbreviations for the month, like Jan, Feb, etc. Write out the full month name for July and May.
+* When showing months in a time series, use 3 letter abbreviations for the month, like Jan, Feb, etc. Write out the full month name for May, June and July.
 * When showing the year in a timeseries, write out the full year, (2026) instead of the abbreviation(‘26).
 * Capitalize the suffix for time of day, and add a space before it. Example: 10:40 AM.
 

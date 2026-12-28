@@ -9,9 +9,9 @@ headericon: book
 
 ## Start with relationships. Simple is better.
 
-Before choosing a chart, identify the relationship in the data you want to show. We outline common relationships you might encounter below. 
-
 Start simple. Add complexity only when it earns its place. For a general audience, use familiar charts such as bar, line, column, and pie charts. Use less common chart types only when they communicate the data more clearly. For example, treemaps, slope charts, box plots, and streamgraphs.
+
+Before choosing a chart, identify the relationship in the data you want to show. We outline common relationships you might encounter below.
 
 ### [Chart alternatives: should I use a chart at all?](/data/visualization-guidelines/choose-the-right-chart/chart-alternatives)
 

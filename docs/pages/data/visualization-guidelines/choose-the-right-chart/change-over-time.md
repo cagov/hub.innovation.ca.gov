@@ -20,7 +20,7 @@ A line chart connects data points to show how values change across a continuous 
 
 ### Best practices
 
-* Limit line charts to 5–6 series. Beyond that, the overlapping lines can be hard to distinguish. This is sometimes called a “spaghetti chart.”
+* Limit line charts to no more than 6 series. Beyond that, the overlapping lines can be hard to distinguish. This is sometimes called a “spaghetti chart.”
 
 ![A spaghetti chart representing 8 race/ethnicity categories with illustrative data about enrollment](/img/dataviz/choose-the-right-chart/before-spaghetti-chart.png)
 
@@ -30,7 +30,7 @@ A line chart connects data points to show how values change across a continuous 
 
 * You can also highlight one cateogory and gray out the rest if you want to focus on one category. Or combine some categories to reduce the number of lines.
 
-* Don't show more than 7–10 points on a connected line chart. Remove points when they are close together (or altogether).
+* Don't show more than 7–10 point markers on a connected line chart. Remove point markers when they are close together (or altogether).
 
 <picture>
   <source media="(min-width: 768px)" srcset="/img/dataviz/choose-the-right-chart/unemployment-line-markers-desktop.png" width="1040" height="651">

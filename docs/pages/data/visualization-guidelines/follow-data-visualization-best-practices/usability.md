@@ -38,4 +38,4 @@ Apply consistent visual patterns. This helps people learn how to interpret commo
 
 * Optimize data sources, code, and APIs. Make sure visualizations respond to user interactions. For example, ensure a visualization updates after applying a filter.
 * Show a “loading icon” instead of showing a blank chart when users need to wait for data to update.
-* Don’t make users wait more than ~800 milliseconds for data to load.
+* Don’t make users wait long for data to load. [Here](http://innovation.ca.gov/page-score-info/) is information on how to improve your site or dashboard's performance.

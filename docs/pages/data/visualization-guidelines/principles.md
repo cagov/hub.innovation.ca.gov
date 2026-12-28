@@ -9,11 +9,11 @@ headericon: book
 
 ## Clarity
 
-People need to easily understand data. Cluttered, ambiguous, or poorly structured visualizations are hard to interpret. Clear visualizations let people understand insights immediately.
+Your audience needs to easily understand data. Cluttered, ambiguous, or poorly structured visualizations are hard to interpret. Clear visualizations lets your audience understand insights immediately.
 
 ## Accuracy
 
-People rely on data to make decisions. Inaccurate and misleading data can lead to misunderstandings, poor decisions, and loss of trust.
+Your audience relies on data to make decisions. Inaccurate and misleading data can lead to misunderstandings, poor decisions, and loss of trust.
 
 ## Accessibility
 
@@ -25,8 +25,8 @@ Data visualizations influence how people understand communities and outcomes. Th
 
 ## Human-centered
 
-Data visualizations should serve people’s needs. Design with the audience in mind. This gives people data that is relevant, usable, and actionable.
+Data visualizations should serve people’s needs. Design with the audience in mind. This gives your audience data that is relevant, usable, and actionable.
 
 ## Transparency
 
-Transparency builds trust. It helps people understand the context and limits of the data.
+Transparency builds trust. It helps your audience understand the context and limits of the data.

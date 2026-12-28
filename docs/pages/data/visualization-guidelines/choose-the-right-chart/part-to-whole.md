@@ -68,7 +68,7 @@ A pie chart divides a circle into slices to show parts of a single total. It’s
 
 Pie charts are widely used, but have well-documented limitations. People are not good at comparing angles and areas.
 
-In most cases, a horizontal bar chart communicates the same information more clearly. People are good at comparing length
+In most cases, a horizontal bar chart communicates the same information more clearly. People are good at comparing length.
 
 ![A pie chart showing 8 race/ethnicity categories using illustrative data](/img/dataviz/choose-the-right-chart/enrollment-as-pie-chart.png)
 
@@ -76,7 +76,7 @@ In most cases, a horizontal bar chart communicates the same information more cle
 
 For example, bar charts are great for comparing different categories. You can easily see the relative size of each group by looking at the length of each bar. Bar charts also handle a larger number of categories well.
 
-In contrast, pie charts tend to get cluttered when there are too many categories. Our eyes aren’t as good at judging angles or areas as they are at comparing bar lengths. For clearer, more accurate comparisons, bar charts are often the better choice.
+In contrast, pie charts tend to get cluttered when there are too many categories. For clearer, more accurate comparisons, bar charts are often the better choice.
 
 ## Donut charts
 

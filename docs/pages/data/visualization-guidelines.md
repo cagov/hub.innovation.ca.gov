@@ -6,7 +6,7 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-<p class="text-lead">Data visualization uses charts, maps, tables, and other visuals to make data easier to understand and use.</p>
+<p class="text-lead">Data visualization uses charts, maps, tables, and other visuals to make data easier to understand and use. This toolkit is intended for staff at ODI, staff across state agencies, and the general public.</p>
 
 Use this toolkit to create clear and accessible visualizations or improve existing ones. Choose what best describes your need to get started. If you’re new to data visualization, try working through the toolkit in order.
 
@@ -93,7 +93,7 @@ Use this toolkit to create clear and accessible visualizations or improve existi
     <div class="card">
         <div class="card-content">
             <div class="title"><h2>I want to style my chart for ODI’s brand</h2></div>
-            <div class="description">Learn more about the elements of a chart, typography, spacing and color palettes that we use at ODI.</div>
+            <div class="description">Learn more about the elements of a chart, typography, spacing and color palettes that we use at ODI. This section is intended for ODI staff only, but can be used as a resource for other agencies that would like to create a style guide of thier own.</div>
             <div class="link">
             <a href="/data/visualization-guidelines/odi-data-visualization-style-guide/">ODI data visualization style guide</a> <span class="angle-bracket"></span>
             </div>
