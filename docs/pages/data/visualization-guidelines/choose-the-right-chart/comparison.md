@@ -7,6 +7,8 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
+Compare values across categories or groups. For example, enrollment by race and/or ethnicity.
+
 ## Bar charts
 
 A bar chart compares values across categories using the length of each bar. It’s best for comparing discrete categories or groups.

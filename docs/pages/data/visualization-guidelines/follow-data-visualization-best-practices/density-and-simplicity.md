@@ -7,7 +7,7 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-Even accurate and clear data becomes ineffective if it is hard to read or interact with. Legibility ensures people can easily scan and interpret information. Remove anything that does not help readers understand the data. Focus attention where it matters most.
+Even accurate and clear data becomes ineffective if it is hard to read or interact with. Legibility ensures people can easily scan and interpret information. Remove anything that does not help readers understand the data. Focus attention where it matters most. Below are recommendations for keeping visualizations simple and easy to read.
 
 ## Design for decisions
 

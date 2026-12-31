@@ -7,7 +7,7 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-Design visualizations so they help people understand and trust the data.
+Design visualizations that help people understand and trust the data. Below are recommendations for making visualizations clear and transparent.
 
 ## Be clear about limitations
 

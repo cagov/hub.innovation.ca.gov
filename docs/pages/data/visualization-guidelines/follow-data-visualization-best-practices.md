@@ -13,7 +13,7 @@ Learn how to create visualizations that are clear, accurate, accessible, and eas
 
 **Fonts, colors, and spacing:** Visit [ODI's data visualization style guide](/data/visualization-guidelines/odi-data-visualization-style-guide/) for the exact values that make a chart look like ODI's.
 
-## Explore best practices:
+Explore data visualization best practices:
 
 ### [Writing effective text](/data/visualization-guidelines/follow-data-visualization-best-practices/writing-effective-text)
 

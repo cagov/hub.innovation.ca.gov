@@ -6,6 +6,7 @@ description: Guidelines for writing effective titles, subtitles and labels
 headerlabel: Guides and playbooks
 headericon: book
 ---
+Use clear and concise language to help users understand your visualizations. Be consistent in how you format numbers and dates. Below are recommendations for writing effective text.
 
 ## Titles and subtitles
 
@@ -67,17 +68,17 @@ headericon: book
 * Do not add .0 to the end of a number. This is extra text that does not increase understanding. Just use the whole number.
 * Use commas in numbers over 999. Example: 12,293 or 14,040,029
 * Thousands
-    * Write out the number. This is clear to people, even after translation.
-    * When writing numbers with limited space (like labels in a chart), use a K instead of writing out the full number.
+    * Write out the number. This is clear to people, even after translation. For example, $15,000.
+    * When writing numbers with limited space (like labels in a chart), use a K instead of writing out the full number. For example, $15K.
 * Millions
-    * For exact numbers where every digit is important, write out the whole number.
-    * For round or approximate numbers, write out the word million. 
-    * When writing numbers with limited space (like labels in a chart), use an M instead of writing out the full number.
+    * For exact numbers where every digit is important, write out the whole number. For example, 15,435,899.
+    * For round or approximate numbers, write out the word million. For example, 40 million.
+    * When writing numbers with limited space (like labels in a chart), use an M instead of writing out the full number. For example, $40M.
 
 ## Dates and time
 
 * When showing months in a time series, use 3 letter abbreviations for the month, like Jan, Feb, etc. Write out the full month name for May, June and July.
-* When showing the year in a timeseries, write out the full year, (2026) instead of the abbreviation(‘26).
+* When showing the year in a timeseries, write out the full year (2026), instead of the abbreviation (‘26).
 * Capitalize the suffix for time of day, and add a space before it. Example: 10:40 AM.
 
 Learn more about [plain language](https://hub.innovation.ca.gov/content-design/principles/write-in-plain-language/) in our content principles.

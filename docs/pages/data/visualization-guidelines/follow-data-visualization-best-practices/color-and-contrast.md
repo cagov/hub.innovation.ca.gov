@@ -6,6 +6,7 @@ description: Guidelines for using color and contrast in data visualization
 headerlabel: Guides and playbooks
 headericon: book
 ---
+Use color to communicate information and draw attention to what matters. Below are recommendations for using color effectively.
 
 ## Use color intentionally
 

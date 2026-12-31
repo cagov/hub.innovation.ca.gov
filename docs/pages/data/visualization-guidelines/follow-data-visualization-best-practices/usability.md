@@ -7,7 +7,7 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-Design visualizations so they are easy to use.
+Design visualizations that are easy to use. Below are recommendations for improving usability.
 
 ## Maintain consistency
 

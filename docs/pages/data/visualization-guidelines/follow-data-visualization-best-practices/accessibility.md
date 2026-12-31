@@ -7,7 +7,7 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-Design visualizations that everyone can use and understand.
+Design visualizations that everyone can use and understand. Below are recommendations for creating accessible visualizations. For more guidance on making web content accessible, explore the [State of California's Web Accessibility Toolkit](https://www.dor.ca.gov/Home/WebAccessibilityToolkit).
 
 ## Give text alternatives
 

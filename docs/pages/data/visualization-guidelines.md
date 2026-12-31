@@ -6,9 +6,11 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-<p class="text-lead">Data visualization uses charts, maps, tables, and other visuals to make data easier to understand and use. This toolkit is intended for staff at ODI, staff across state agencies, and the general public.</p>
+<p class="text-lead">Data visualization uses charts, maps, tables, and other visuals to make data easier to understand and use. In this toolkit, we use <em>data visualization, visualization,</em> and <em>chart</em> to mean the same thing.</p>
 
-Use this toolkit to create clear and accessible visualizations or improve existing ones. Choose what best describes your need to get started. If you’re new to data visualization, try working through the toolkit in order.
+We created this toolkit for staff at ODI and across state departments. Use it to create clear and accessible visualizations or improve existing ones. Depending on the tool you use, some chart types, features or design options may not be possible.
+
+To get started, choose the option that best meets your needs. If you're new to data visualization, try working through the toolkit in order.
 
 <style>
 .dataviz-card-list {

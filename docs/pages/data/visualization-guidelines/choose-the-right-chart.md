@@ -7,9 +7,9 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-## Start with relationships. Simple is better.
+Start with relationships.
 
-Start simple. Add complexity only when it earns its place. For a general audience, use familiar charts such as bar, line, column, and pie charts. Use less common chart types only when they communicate the data more clearly. For example, treemaps, slope charts, box plots, and streamgraphs.
+Simple is better. Add complexity only when it earns its place. For a general audience, use familiar charts such as bar, line, column, and pie charts. Use less common chart types only when they communicate the data more clearly. For example, treemaps, slope charts, box plots, and streamgraphs.
 
 Before choosing a chart, identify the relationship in the data you want to show. We outline common relationships you might encounter below.
 
@@ -28,7 +28,7 @@ Before choosing a chart, identify the relationship in the data you want to show.
 ### [Part-to-whole: what share of the total is this?](/data/visualization-guidelines/choose-the-right-chart/part-to-whole)
 
 * Stacked bar charts
-* Tree maps
+* Treemaps
 * Waffle (or grid) charts
 * Pie charts
 * Donut charts

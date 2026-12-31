@@ -7,7 +7,7 @@ headerlabel: Guides and playbooks
 headericon: book
 ---
 
-Make sure visualizations accurately represent the data. Use formats that accurately communicate the relationships in the data.
+Make sure visualizations accurately represent the data. Use formats that accurately communicate the relationships in the data. Below are recommendations for creating accurate and trustworthy visualizations.
 
 ## Avoid 3D charts
 

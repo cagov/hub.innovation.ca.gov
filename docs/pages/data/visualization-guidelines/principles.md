@@ -6,6 +6,7 @@ description: ODI's approach to data visualization
 headerlabel: Guides and playbooks
 headericon: book
 ---
+We created these principles to help you make decisions when designing data visualizations. They also form the foundation for the [best practices](/data/visualization-guidelines/follow-data-visualization-best-practices/) in this toolkit. Apply these principles regardless of the tools you use or the types of charts you create.
 
 ## Clarity
 
